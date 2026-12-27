@@ -1,0 +1,21 @@
+{
+  "version": "a8eedcd",
+  "protocol": 4,
+  "builds": {
+    "darwin-amd64": {
+      "sha256": "a32a094da7c4d5536d82fe394dd41cb5fe70d222e91dcb36b59701b668890a73"
+    },
+    "darwin-arm64": {
+      "sha256": "d4e10a8becf51233c78b435cb6f38930f9e071e3bba35473244adbfe1cc9929d"
+    },
+    "linux-amd64": {
+      "sha256": "811ee6321cd7a99160cc46ea3ccc3caa74fb7b9e881cb1b7792a1893ac07ab34"
+    },
+    "linux-arm64": {
+      "sha256": "bb57aa94d972ed076d21bd967182a41e4a969b6efc7994924007d5610b44aad1"
+    }
+  },
+  "key": "hYnGYl+Z6gvSJBVFxYHNWfiz00QsOLx87bUd2wJaxNc=",
+  "signature": "ngVuVX6WNXEBLVJr6jGnMBH8ltNXFy0d+1xbKbL4MrZpOvVY9PvhrWri2EQCq06hV+DKlcD9j2f1cBXW0s/JCg==",
+  "release": "{\"version\":\"a8eedcd\",\"protocol\":4,\"builds\":{\"darwin-amd64\":{\"sha256\":\"a32a094da7c4d5536d82fe394dd41cb5fe70d222e91dcb36b59701b668890a73\"},\"darwin-arm64\":{\"sha256\":\"d4e10a8becf51233c78b435cb6f38930f9e071e3bba35473244adbfe1cc9929d\"},\"linux-amd64\":{\"sha256\":\"811ee6321cd7a99160cc46ea3ccc3caa74fb7b9e881cb1b7792a1893ac07ab34\"},\"linux-arm64\":{\"sha256\":\"bb57aa94d972ed076d21bd967182a41e4a969b6efc7994924007d5610b44aad1\"}}}"
+}
